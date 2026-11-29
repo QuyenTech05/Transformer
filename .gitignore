@@ -1,0 +1,9 @@
+rawdata/
+__pycache__/
+*.pyc
+.venv/
+venv/
+checkpoints/
+*.pt
+*.pth
+.env
