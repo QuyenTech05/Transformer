@@ -1,1 +1,1 @@
-dataset: git@github.com:telexyz/data.git
+dataset: https://github.com/telexyz/data.git
